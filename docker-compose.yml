@@ -10,7 +10,7 @@ services:
       - PGID=1000
       - TZ=America/Mexico_City
     volumes:
-      - D:/media/radarr/data:/config
+      - D:/media/radarr/data:/config ### cambiar esto
       - D:/media/movies:/movies
       - D:/media/downloads:/downloads
     ports:
@@ -30,7 +30,7 @@ services:
       - D:/media/downloads:/downloads
     ports:
       - 8989:8989
-    restart: unless-stopped
+    restart: unless-stopped 
 
   prowlarr:
     image: lscr.io/linuxserver/prowlarr:latest
